@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ MieXie's 2025 Winter Break Strategy</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables for Easy Theming */
+        :root {
+            --primary-color: #0077c9; /* Deep Blue */
+            --accent-color: #ffaa00; /* Bright Orange/Yellow */
+            --text-color: #1a1a1a;
+            --subtle-text-color: #6c757d;
+            --background-color: #f0f4f8; /* Very light cool grey */
+            --card-background: #ffffff;
+            --shadow-light: 0 8px 25px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* -------------------------- Global Styles -------------------------- */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            max-width: 950px;
+            width: 100%;
+            background-color: var(--card-background);
+            box-shadow: var(--shadow-light);
+            border-radius: 20px; /* Modern, large radius */
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        /* -------------------------- Keyframe Animations -------------------------- */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Apply animation to major sections */
+        .animated {
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0; /* Start hidden */
+        }
+
+        /* Delay for sequential animation */
+        .bio-section { animation-delay: 0.2s; }
+        .plan-grid { animation-delay: 0.4s; }
+        .plan-card:nth-child(1) { animation-delay: 0.5s; }
+        .plan-card:nth-child(2) { animation-delay: 0.6s; }
+        .plan-card:nth-child(3) { animation-delay: 0.7s; }
+        
+        /* -------------------------- Header -------------------------- */
+        header {
+            background: linear-gradient(135deg, #0077c9 0%, #00b4d8 100%); /* Gradient background */
+            color: white;
+            padding: 50px 60px 40px;
+            position: relative;
+            border-bottom: 5px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+        
+        /* -------------------------- Bio Section -------------------------- */
+        .bio-section {
+            padding: 30px 60px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .bio-section h2 {
+            font-size: 1.3em;
+            color: var(--primary-color);
+            margin-top: 0;
+            font-weight: 600;
+        }
+
+        .bio-details {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .bio-details span {
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        /* -------------------------- Plan Grid -------------------------- */
+        .plan-grid-wrapper {
+            padding: 40px 60px;
+        }
+
+        .plan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .plan-card {
+            background-color: var(--background-color);
+            padding: 30px;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: default;
+            border-left: 5px solid transparent;
+        }
+
+        /* Hover Animation */
+        .plan-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-left-color: var(--accent-color);
+        }
+
+        .plan-card h4 {
+            font-size: 1.25em;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+
+        .plan-card .emoji {
+            font-size: 1.4em;
+            margin-right: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .plan-card:hover .emoji {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        .plan-card p {
+            font-size: 0.95em;
+            color: var(--subtle-text-color);
+        }
+
+        /* -------------------------- Footer -------------------------- */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            border-top: 1px solid #e0e0e0;
+            color: var(--subtle-text-color);
+            font-size: 0.85em;
+            background-color: #fcfcfc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="animated">
+            <h1>Winter Break Strategy 2025</h1>
+            <p>Focused on rejuvenation, connection, and strategic academic maintenance.</p>
+        </header>
+
+        <section class="bio-section animated">
+            <h2>Student Profile</h2>
+            <div class="bio-details">
+                <p>
+                    <span>Name:</span> MieXie<br>
+                    <span>Status:</span> IGCSE Student<br>
+                    <span>School:</span> API School, Siem Reap, Cambodia
+                </p>
+            </div>
+            <p style="font-style: italic; color: var(--subtle-text-color);">
+                This break is designed to achieve a healthy balance between deep rest and constructive, non-intensive skill maintenance, maximizing preparedness for the next term.
+            </p>
+        </section>
+
+        <div class="plan-grid-wrapper">
+            <h2 style="font-weight: 700; font-size: 1.6em; margin-bottom: 30px; color: var(--text-color);">🚀 Core Objectives</h2>
+            
+            <div class="plan-grid">
+                
+                <div class="plan-card animated">
+                    <h4><span class="emoji">🧶</span> Creative Skill Development</h4>
+                    <p>
+                        Dedicated time will be allocated to **crocheting**. This activity serves as a primary method of active relaxation, promoting mindfulness and hands-on skill development outside of the academic curriculum. The goal is to complete a tangible project, fostering creativity and discipline.
+                    </p>
+                </div>
+
+                <div class="plan-card animated">
+                    <h4><span class="emoji">👨‍👩‍👧‍👦</span> Family Engagement & Connection</h4>
+                    <p>
+                        A priority during the break is to travel to **visit a family member in another province**. This travel is essential for personal well-being and strengthening family ties, reinforcing the importance of social and emotional connection alongside academic pursuits.
+                    </p>
+                </div>
+
+                <div class="plan-card animated" style="grid-column: span 1 / auto;">
+                    <h4><span class="emoji">🧠</span> Academic Consolidation Day</h4>
+                    <p>
+                        **One full day** will be scheduled for a focused, systematic **review of previously learned material**. This is a preventative measure against knowledge erosion, ensuring foundational concepts remain fresh, limited to a single day to maximize rest.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            Prepared for 2025 Winter Break | API School Student | Designed for Balance and Productivity
+        </footer>
+    </div>
+
+</body>
+</html>
